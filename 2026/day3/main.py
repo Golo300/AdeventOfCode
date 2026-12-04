@@ -69,7 +69,7 @@ def findRotateSquares(map):
     return count
 
 if __name__ == "__main__":
-    print("Day 1")
+    print("Day 3")
     f = open("input", "r")
     map = readInput(f)
     result = findRotateSquares(map)
